@@ -1,0 +1,10 @@
+export { default as HeroSection } from "./HeroSection";
+export { default as WhatIsSection } from "./WhatIsSection";
+export { default as StructureSection } from "./StructureSection";
+export { default as ParticipationSection } from "./ParticipationSection";
+export { default as StepsSection } from "./StepsSection";
+export { default as WorkWithSection } from "./WorkWithSection";
+export { default as TrustSection } from "./TrustSection";
+export { default as ExploreSection } from "./ExploreSection";
+export { default as FaqSection } from "./FaqSection";
+export { default as FinalCtaSection } from "./FinalCtaSection";

@@ -17,7 +17,9 @@ export type MenuIconName =
   | "globe"
   | "person"
   | "truck"
-  | "plane";
+  | "plane"
+  | "sun"
+  | "grid";
 
 const paths: Record<MenuIconName, string> = {
   layers: "M12 3 2 8l10 5 10-5-10-5Zm-10 8 10 5 10-5M2 16l10 5 10-5",
@@ -46,6 +48,8 @@ const paths: Record<MenuIconName, string> = {
     "M2 7h11v10H2Zm11 3h5l3 3v4h-8Zm-8.5 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm11 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z",
   plane:
     "m2 12 20-8-8 20-2-8-8-2Z",
+  sun: "M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM12 3v1.5M12 19.5V21M3 12h1.5M19.5 12H21M5.6 5.6l1.1 1.1M17.3 17.3l1.1 1.1M5.6 18.4l1.1-1.1M17.3 6.7l1.1-1.1",
+  grid: "M4 4h6v6H4Zm10 0h6v6h-6ZM4 14h6v6H4Zm10 0h6v6h-6Z",
 };
 
 type MenuIconProps = {
