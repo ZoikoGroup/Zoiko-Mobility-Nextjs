@@ -80,8 +80,8 @@ export const footerColumns: NavGroup[] = [
     href: "/mobility",
     links: [
       { label: "About Zoiko Mobility", href: "/about-us" },
-      { label: "Mobility Technology", href: "/mobility/technology" },
-      { label: "Mobility Platform", href: "/mobility/platform" },
+      { label: "Mobility Technology", href: "/mobility-technology" },
+      { label: "Mobility Platform", href: "/mobility-platform" },
       { label: "Cities & Communities", href: "/mobility/cities-and-communities" },
     ],
   },
