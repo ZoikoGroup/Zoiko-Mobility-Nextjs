@@ -19,7 +19,7 @@ const columns: {
     icon: "people",
     label: "People & Platforms",
     links: [
-      { label: "Ride Platforms", href: "/what-we-do/ride-platforms" },
+      { label: "Ride Platforms", href: "/ride-platforms" },
       { label: "Driver Technology", href: "/what-we-do/driver-technology" },
     ],
   },

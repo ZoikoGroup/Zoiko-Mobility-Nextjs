@@ -8,7 +8,7 @@ const participants: { icon: MenuIconName; title: string; description: string; li
     title: "Riders",
     description: "Technology designed to help people discover and access eligible mobility services.",
     linkLabel: "Explore ride platforms",
-    href: "/what-we-do/ride-platforms",
+    href: "/ride-platforms",
   },
   {
     icon: "steering-wheel",
