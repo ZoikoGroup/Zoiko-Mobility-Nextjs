@@ -14,8 +14,8 @@ export const primaryNav: NavGroup[] = [
     label: "Our Brands",
     href: "/our-brands",
     links: [
-      { label: "Zoiko Rides", href: "/brands/zoiko-rides" },
-      { label: "DriverXtra", href: "/brands/driverxtra" },
+      { label: "Zoiko Rides", href: "/zoiko-rides" },
+      { label: "DriverXtra", href: "/driverxtra" },
       { label: "Our Brands", href: "/our-brands" },
     ],
   },
@@ -82,7 +82,7 @@ export const footerColumns: NavGroup[] = [
       { label: "About Zoiko Mobility", href: "/about-us" },
       { label: "Mobility Technology", href: "/mobility-technology" },
       { label: "Mobility Platform", href: "/mobility-platform" },
-      { label: "Cities & Communities", href: "/mobility/cities-and-communities" },
+      { label: "Cities & Communities", href: "/cities-communities" },
     ],
   },
   {
