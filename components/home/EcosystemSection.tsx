@@ -8,7 +8,7 @@ const items: { icon: MenuIconName; title: string; description: string; linkLabel
     title: "Riders",
     description: "Technology for clearer, more dependable journeys.",
     linkLabel: "Ride Platforms",
-    linkHref: "/what-we-do/ride-platforms",
+    linkHref: "/ride-platforms",
   },
   {
     icon: "steering-wheel",

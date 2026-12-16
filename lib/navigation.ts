@@ -23,7 +23,7 @@ export const primaryNav: NavGroup[] = [
     label: "What We Do",
     href: "/what-we-do",
     links: [
-      { label: "Ride Platforms", href: "/what-we-do/ride-platforms" },
+      { label: "Ride Platforms", href: "/ride-platforms" },
       { label: "Driver Technology", href: "/what-we-do/driver-technology" },
       { label: "Business Mobility", href: "/what-we-do/business-mobility" },
       { label: "Partner Ecosystem", href: "/what-we-do/partner-ecosystem" },
