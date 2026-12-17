@@ -15,14 +15,14 @@ const participants: { icon: MenuIconName; title: string; description: string; li
     title: "Drivers",
     description: "Technology designed around the realities of providing transportation.",
     linkLabel: "Explore driver technology",
-    href: "/what-we-do/driver-technology",
+    href: "/driver-technology",
   },
   {
     icon: "briefcase",
     title: "Businesses & transportation partners",
     description: "Technology intended to support coordination across organizations, fleets and transportation providers.",
     linkLabel: "Explore partner ecosystem",
-    href: "/what-we-do/partner-ecosystem",
+    href: "/partner-ecosystem",
   },
   {
     icon: "building",

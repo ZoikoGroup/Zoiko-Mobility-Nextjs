@@ -13,7 +13,7 @@ const pillars: {
     icon: "shield",
     title: "Safety",
     description: "Safer experiences through thoughtful design and operational excellence.",
-    href: "/safety-and-trust/safety",
+    href: "/safety",
   },
   {
     icon: "lock",

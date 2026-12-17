@@ -15,7 +15,7 @@ const items: { icon: MenuIconName; title: string; description: string; linkLabel
     title: "Business mobility",
     description: "Mobility infrastructure for organizations and their teams.",
     linkLabel: "Learn more",
-    linkHref: "/business-and-public-sector/business-mobility",
+    linkHref: "/business-mobility",
   },
   {
     icon: "plane",
