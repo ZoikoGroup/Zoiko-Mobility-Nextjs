@@ -15,14 +15,14 @@ const items: { icon: MenuIconName; title: string; description: string; linkLabel
     title: "Drivers",
     description: "Technology designed around driver participation and the realities of providing mobility services.",
     linkLabel: "Driver Technology",
-    linkHref: "/what-we-do/driver-technology",
+    linkHref: "/driver-technology",
   },
   {
     icon: "briefcase",
     title: "Businesses & Partners",
     description: "Infrastructure for organizations, fleets and mobility partners.",
     linkLabel: "Business Mobility",
-    linkHref: "/what-we-do/business-mobility",
+    linkHref: "/business-mobility",
   },
   {
     icon: "building",

@@ -12,7 +12,7 @@ const columns: {
     label: "Mobility Technology",
     links: [
       { label: "Mobility Technology", href: "/what-we-do/mobility-technology" },
-      { label: "Partner Ecosystem", href: "/what-we-do/partner-ecosystem" },
+      { label: "Partner Ecosystem", href: "/partner-ecosystem" },
     ],
   },
   {
@@ -20,14 +20,14 @@ const columns: {
     label: "People & Platforms",
     links: [
       { label: "Ride Platforms", href: "/ride-platforms" },
-      { label: "Driver Technology", href: "/what-we-do/driver-technology" },
+      { label: "Driver Technology", href: "/driver-technology" },
     ],
   },
   {
     icon: "building",
     label: "Organizations & Places",
     links: [
-      { label: "Business Mobility", href: "/what-we-do/business-mobility" },
+      { label: "Business Mobility", href: "/business-mobility" },
       { label: "Cities & Communities", href: "/what-we-do/cities-and-communities" },
     ],
   },

@@ -24,16 +24,16 @@ export const primaryNav: NavGroup[] = [
     href: "/what-we-do",
     links: [
       { label: "Ride Platforms", href: "/ride-platforms" },
-      { label: "Driver Technology", href: "/what-we-do/driver-technology" },
-      { label: "Business Mobility", href: "/what-we-do/business-mobility" },
-      { label: "Partner Ecosystem", href: "/what-we-do/partner-ecosystem" },
+      { label: "Driver Technology", href: "/driver-technology" },
+      { label: "Business Mobility", href: "/business-mobility" },
+      { label: "Partner Ecosystem", href: "/partner-ecosystem" },
     ],
   },
   {
     label: "Safety & Trust",
     href: "/safety-and-trust",
     links: [
-      { label: "Safety", href: "/safety-and-trust/safety" },
+      { label: "Safety", href: "/safety" },
       { label: "Privacy", href: "/safety-and-trust/privacy" },
       { label: "Security", href: "/safety-and-trust/security" },
       { label: "Accessibility", href: "/safety-and-trust/accessibility" },
@@ -109,7 +109,7 @@ export const footerColumns: NavGroup[] = [
     label: "Business & Public Sector",
     href: "/business-and-public-sector",
     links: [
-      { label: "Business Mobility", href: "/business-and-public-sector/business-mobility" },
+      { label: "Business Mobility", href: "/business-mobility" },
       { label: "Airports & Travel", href: "/business-and-public-sector/airports-and-travel" },
       { label: "Cities & Public Sector", href: "/business-and-public-sector/cities-and-public-sector" },
       { label: "Register Your Interest", href: "/business-and-public-sector/register-interest" },

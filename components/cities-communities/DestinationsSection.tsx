@@ -20,7 +20,7 @@ const destinations = [
       "for transportation providers.",
     ],
     linkLabel: "Explore partner ecosystem",
-    href: "/what-we-do/partner-ecosystem",
+    href: "/partner-ecosystem",
   },
   {
     title: "Riders",

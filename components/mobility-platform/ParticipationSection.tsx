@@ -22,7 +22,7 @@ const paths = [
     title: "Organizations",
     description: "Explore mobility use cases for businesses, subject to applicable commercial and market readiness.",
     linkLabel: "Explore business mobility",
-    href: "/business-and-public-sector/business-mobility",
+    href: "/business-mobility",
     image: "/images/mobility-platform/place-organizations.webp",
     alt: "Group of professionals collaborating in a bright office",
   },
