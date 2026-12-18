@@ -34,8 +34,8 @@ export const primaryNav: NavGroup[] = [
     href: "/safety-and-trust",
     links: [
       { label: "Safety", href: "/safety" },
-      { label: "Privacy", href: "/safety-and-trust/privacy" },
-      { label: "Security", href: "/safety-and-trust/security" },
+      { label: "Privacy", href: "/privacy" },
+      { label: "Security", href: "/security" },
       { label: "Accessibility", href: "/safety-and-trust/accessibility" },
       { label: "Responsible Technology", href: "/safety-and-trust/responsible-technology" },
     ],
@@ -139,10 +139,10 @@ export const footerColumns: NavGroup[] = [
     label: "Legal & Governance",
     href: "/legal",
     links: [
-      { label: "Privacy", href: "/legal/privacy" },
+      { label: "Privacy", href: "/privacy" },
       { label: "Cookies", href: "/legal/cookies" },
       { label: "Terms of Use", href: "/legal/terms-of-use" },
-      { label: "Security", href: "/legal/security" },
+      { label: "Security", href: "/security" },
       { label: "Legal Notices", href: "/legal/notices" },
       { label: "Sitemap", href: "/legal/sitemap" },
     ],

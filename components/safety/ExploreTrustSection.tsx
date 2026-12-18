@@ -6,13 +6,13 @@ const topics = [
     title: "Privacy",
     description: "Responsible handling of personal information.",
     linkLabel: "Explore Privacy",
-    href: "/safety-and-trust/privacy",
+    href: "/privacy",
   },
   {
     title: "Security",
     description: "Protection of systems and accounts.",
     linkLabel: "Explore Security",
-    href: "/safety-and-trust/security",
+    href: "/security",
   },
   {
     title: "Accessibility",

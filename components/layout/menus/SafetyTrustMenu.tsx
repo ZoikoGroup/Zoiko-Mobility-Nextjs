@@ -19,13 +19,13 @@ const pillars: {
     icon: "lock",
     title: "Privacy",
     description: "Respecting and protecting people's information.",
-    href: "/safety-and-trust/privacy",
+    href: "/privacy",
   },
   {
     icon: "shield",
     title: "Security",
     description: "Protecting our platforms, people and partners.",
-    href: "/safety-and-trust/security",
+    href: "/security",
   },
   {
     icon: "accessibility",
@@ -45,7 +45,7 @@ const pillars: {
 const policyLinks = [
   { label: "Privacy policy", href: "/legal/privacy" },
   { label: "Accessibility statement", href: "/safety-and-trust/accessibility" },
-  { label: "Security contact", href: "/safety-and-trust/security" },
+  { label: "Security contact", href: "/security" },
 ];
 
 export default function SafetyTrustMenu() {
