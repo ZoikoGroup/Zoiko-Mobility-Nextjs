@@ -22,7 +22,7 @@ const participants = [
     title: "Transport partners",
     description: "Eligible transport partners may help provide capacity where authorized.",
     linkLabel: "Explore Fleet & Transportation",
-    href: "/partners/fleet-and-transportation",
+    href: "/fleet-transportation",
   },
 ];
 

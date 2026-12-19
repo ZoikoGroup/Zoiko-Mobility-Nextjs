@@ -26,7 +26,7 @@ export default function AccessibilityDesignSection() {
           </p>
 
           <Link
-            href="/safety-and-trust/accessibility"
+            href="/accessibility"
             className="group/link inline-flex w-fit items-center gap-[6px] border-b border-transparent pb-[1px] text-[15px] font-semibold leading-[24px] text-[#C1440C] transition-colors hover:text-[#1B1830]"
           >
             <span>Explore our accessibility approach</span>

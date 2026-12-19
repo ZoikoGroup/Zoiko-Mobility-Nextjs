@@ -8,14 +8,14 @@ const pathways = [
     title: "Fleet & Transportation",
     description: "Explore how eligible fleet and transportation providers may participate.",
     linkLabel: "Explore Fleet & Transportation",
-    href: "/partners/fleet-and-transportation",
+    href: "/fleet-transportation",
   },
   {
     icon: "/images/partner-ecosystem/icon-technology-partners.svg",
     title: "Technology Partners",
     description: "Explore opportunities for governed technology collaboration.",
     linkLabel: "Explore Technology Partners",
-    href: "/partners/technology-partners",
+    href: "/technology-partners",
   },
   {
     icon: "/images/partner-ecosystem/icon-business-mobility.svg",

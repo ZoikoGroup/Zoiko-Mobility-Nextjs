@@ -18,13 +18,13 @@ const topics = [
     title: "Accessibility",
     description: "Inclusive digital experiences.",
     linkLabel: "Explore Accessibility",
-    href: "/safety-and-trust/accessibility",
+    href: "/accessibility",
   },
   {
     title: "Responsible Technology",
     description: "Accountability and oversight.",
     linkLabel: "Explore Responsible Technology",
-    href: "/safety-and-trust/responsible-technology",
+    href: "/responsible-technology",
   },
 ];
 
