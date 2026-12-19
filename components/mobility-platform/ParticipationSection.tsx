@@ -30,7 +30,7 @@ const paths = [
     title: "Fleet & transportation partners",
     description: "Learn about potential participation through approved partnership models.",
     linkLabel: "Explore fleet and transportation partnerships",
-    href: "/partners/fleet-and-transportation",
+    href: "/fleet-transportation",
     image: "/images/mobility-platform/place-fleet-partners.webp",
     alt: "Row of white delivery vans parked outdoors",
   },

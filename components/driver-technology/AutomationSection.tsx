@@ -35,7 +35,7 @@ export default function AutomationSection() {
           </p>
 
           <div className="mt-[24px]">
-            <DriverTechArrowLink href="/safety-and-trust/responsible-technology" tone="light">
+            <DriverTechArrowLink href="/responsible-technology" tone="light">
               Explore Responsible Technology
             </DriverTechArrowLink>
           </div>

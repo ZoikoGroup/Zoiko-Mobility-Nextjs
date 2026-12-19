@@ -16,7 +16,7 @@ export default function ExploreSection() {
 
           <div className="mt-[24px] flex">
             <SweepLink
-              href="/partners/enquiries"
+              href="/partner-enquiries"
               className="h-[52px] items-center justify-center rounded-[10px] border-[1.5px] border-solid border-transparent bg-[#E8720C] px-[28px] text-[16px] font-semibold leading-[25.6px] text-[#FFFFFF] hover:border-[#E8720C]"
               fillClassName="bg-[#FFFFFF]"
               hoverTextClassName="group-hover/sweep:text-[#E8720C]"

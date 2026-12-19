@@ -19,33 +19,33 @@ const pillars: {
     icon: "lock",
     title: "Privacy",
     description: "Respecting and protecting people's information.",
-    href: "/safety-and-trust/privacy",
+    href: "/privacy",
   },
   {
     icon: "shield",
     title: "Security",
     description: "Protecting our platforms, people and partners.",
-    href: "/safety-and-trust/security",
+    href: "/security",
   },
   {
     icon: "accessibility",
     title: "Accessibility",
     description: "More inclusive mobility for more people.",
-    href: "/safety-and-trust/accessibility",
+    href: "/accessibility",
   },
   {
     icon: "leaf",
     title: "Responsible Technology",
     description: "Advancing innovation responsibly for a better, more sustainable tomorrow.",
-    href: "/safety-and-trust/responsible-technology",
+    href: "/responsible-technology",
     wide: true,
   },
 ];
 
 const policyLinks = [
   { label: "Privacy policy", href: "/legal/privacy" },
-  { label: "Accessibility statement", href: "/safety-and-trust/accessibility" },
-  { label: "Security contact", href: "/safety-and-trust/security" },
+  { label: "Accessibility statement", href: "/accessibility" },
+  { label: "Security contact", href: "/security" },
 ];
 
 export default function SafetyTrustMenu() {

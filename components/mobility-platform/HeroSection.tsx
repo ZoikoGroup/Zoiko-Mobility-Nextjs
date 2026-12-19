@@ -52,7 +52,7 @@ export default function HeroSection() {
               Explore participation paths
             </SweepLink>
             <SweepLink
-              href="/partners/become-a-partner"
+              href="/become-a-partner"
               className="rounded-lg border border-brand-purple bg-white px-7 py-3.5 text-base font-semibold text-brand-purple-dark"
               fillClassName="bg-brand-purple"
               hoverTextClassName="group-hover/sweep:text-white"
