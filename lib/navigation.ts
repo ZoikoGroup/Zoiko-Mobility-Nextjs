@@ -65,11 +65,11 @@ export const primaryNav: NavGroup[] = [
     label: "Newsroom",
     href: "/newsroom",
     links: [
-      { label: "News", href: "/newsroom/news" },
-      { label: "Announcements", href: "/newsroom/announcements" },
-      { label: "Insights", href: "/newsroom/insights" },
-      { label: "Media Resources", href: "/newsroom/media-resources" },
-      { label: "FAQ", href: "/newsroom/faq" },
+      { label: "News", href: "/news" },
+      { label: "Announcements", href: "/announcements" },
+      { label: "Insights", href: "/insights" },
+      { label: "Media Resources", href: "/media-resources" },
+      { label: "FAQ", href: "/frequently-asked-questions" },
     ],
   },
 ];

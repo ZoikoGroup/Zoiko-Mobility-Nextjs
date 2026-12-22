@@ -92,7 +92,7 @@ const routes: LinkCard[] = [
     title: "Media inquiry",
     description: "Working on a story about Zoiko Mobility? Use our media resources instead.",
     linkLabel: "Explore Media Resources",
-    href: "/newsroom/media-resources",
+    href: "/media-resources",
   },
 ];
 
