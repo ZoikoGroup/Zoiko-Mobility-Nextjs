@@ -110,9 +110,9 @@ export const footerColumns: NavGroup[] = [
     href: "/business-and-public-sector",
     links: [
       { label: "Business Mobility", href: "/business-mobility" },
-      { label: "Airports & Travel", href: "/business-and-public-sector/airports-and-travel" },
+      { label: "Airports & Travel", href: "/airports-travel-partnerships" },
       { label: "Cities & Public Sector", href: "/business-and-public-sector/cities-and-public-sector" },
-      { label: "Register Your Interest", href: "/business-and-public-sector/register-interest" },
+      { label: "Register Your Interest", href: "/register-your-interest" },
     ],
   },
   {
