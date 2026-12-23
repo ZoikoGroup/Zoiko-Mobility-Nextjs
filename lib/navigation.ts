@@ -130,7 +130,7 @@ export const footerColumns: NavGroup[] = [
     href: "/careers",
     links: [
       { label: "Careers", href: "/careers" },
-      { label: "Life at Zoiko Mobility", href: "/careers/life-at-zoiko-mobility" },
+      { label: "Life at Zoiko Mobility", href: "/life-at-zoiko-mobility" },
       { label: "Help / Support", href: "/support" },
       { label: "Accessibility Feedback", href: "/support/accessibility-feedback" },
     ],
