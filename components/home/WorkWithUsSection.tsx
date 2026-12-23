@@ -8,14 +8,14 @@ const items: { icon: MenuIconName; title: string; description: string; linkLabel
     title: "Fleet & transportation partners",
     description: "Connect fleets and transportation providers with the Zoiko Mobility ecosystem.",
     linkLabel: "Learn more",
-    linkHref: "/partners/fleet-and-transportation",
+    linkHref: "/fleet-transportation",
   },
   {
     icon: "briefcase",
     title: "Business mobility",
     description: "Mobility infrastructure for organizations and their teams.",
     linkLabel: "Learn more",
-    linkHref: "/business-and-public-sector/business-mobility",
+    linkHref: "/business-mobility",
   },
   {
     icon: "plane",

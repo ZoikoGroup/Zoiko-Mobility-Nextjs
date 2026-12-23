@@ -90,7 +90,7 @@ export default function PartnersMenu() {
           title="Greater mobility. Stronger together."
           description="We collaborate with businesses, governments and communities to build smarter, safer and more inclusive cities."
           ctaLabel="Become a partner"
-          ctaHref="/partners/become-a-partner"
+          ctaHref="/become-a-partner"
           ctaVariant="blue"
           caption="Ideas today. A more connected tomorrow."
           image="/images/menu/partners-promo.png"
@@ -126,7 +126,7 @@ export default function PartnersMenu() {
           tone="orange"
           title="Partnership enquiries"
           description="Talk to our partnerships team"
-          href="/partners/enquiries"
+          href="/partner-enquiries"
         />
         <BottomAction
           icon="document"

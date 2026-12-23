@@ -1,0 +1,9 @@
+export { default as HeroSection } from "./HeroSection";
+export { default as GuidanceSection } from "./GuidanceSection";
+export { default as ProtectAccountSection } from "./ProtectAccountSection";
+export { default as DesignPrinciplesSection } from "./DesignPrinciplesSection";
+export { default as IdentityProtectionSection } from "./IdentityProtectionSection";
+export { default as DisclosureSection } from "./DisclosureSection";
+export { default as AssuranceSection } from "./AssuranceSection";
+export { default as TrustSection } from "./TrustSection";
+export { default as FaqSection } from "./FaqSection";
