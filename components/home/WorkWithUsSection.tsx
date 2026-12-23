@@ -29,7 +29,7 @@ const items: { icon: MenuIconName; title: string; description: string; linkLabel
     title: "Cities & public sector",
     description: "Technology built around local requirements and communities.",
     linkLabel: "Learn more",
-    linkHref: "/business-and-public-sector/cities-and-public-sector",
+    linkHref: "/cities-public-sector-partnership",
   },
 ];
 
