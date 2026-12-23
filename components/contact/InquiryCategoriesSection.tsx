@@ -23,8 +23,8 @@ const inquiryCards: InquiryCard[] = [
     title: "Partnerships",
     description: "Start a new partnership, or follow up on an existing one.",
     links: [
-      { label: "Explore partnership areas", href: "/partners" },
-      { label: "Existing partner follow-up", href: "/partners/enquiries" },
+      { label: "Explore partnership areas", href: "/partner-ecosystem" },
+      { label: "Existing partner follow-up", href: "/partner-enquiries" },
     ],
   },
   {
@@ -44,22 +44,22 @@ const inquiryCards: InquiryCard[] = [
   {
     title: "Privacy",
     description: "Questions about personal data and privacy rights.",
-    links: [{ label: "Privacy", href: "/safety-and-trust/privacy" }],
+    links: [{ label: "Privacy", href: "/privacy" }],
   },
   {
     title: "Security",
     description: "Security concerns or responsible disclosure guidance.",
-    links: [{ label: "Security", href: "/safety-and-trust/security" }],
+    links: [{ label: "Security", href: "/security" }],
   },
   {
     title: "Accessibility",
     description: "Feedback about the accessibility of our digital products.",
-    links: [{ label: "Accessibility", href: "/safety-and-trust/accessibility" }],
+    links: [{ label: "Accessibility", href: "/accessibility" }],
   },
   {
     title: "Safety or urgent concerns",
     description: "General safety information. If someone is in immediate danger, contact local emergency services.",
-    links: [{ label: "Safety", href: "/safety-and-trust/safety" }],
+    links: [{ label: "Safety", href: "/safety" }],
   },
 ];
 
