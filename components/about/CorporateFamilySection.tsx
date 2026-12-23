@@ -32,7 +32,7 @@ export default function CorporateFamilySection() {
           and clear accountability for its own products, partners and operations.
         </p>
         <Link
-          href="/company/zoiko-group"
+          href="/zoiko-group"
           className="group/link mt-3 flex w-fit items-center gap-1.5 text-sm font-semibold text-brand-orange transition-colors hover:text-brand-orange-dark"
         >
           Discover Zoiko Group

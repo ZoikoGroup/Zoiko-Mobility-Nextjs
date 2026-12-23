@@ -57,8 +57,8 @@ export const primaryNav: NavGroup[] = [
       { label: "About", href: "/about-us" },
       { label: "Leadership", href: "/company/leadership" },
       { label: "Our Story", href: "/company/our-story" },
-      { label: "Zoiko Group", href: "/company/zoiko-group" },
-      { label: "Contact", href: "/company/contact" },
+      { label: "Zoiko Group", href: "/zoiko-group" },
+      { label: "Contact", href: "/contact" },
     ],
   },
   {
