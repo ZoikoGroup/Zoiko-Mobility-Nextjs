@@ -20,7 +20,7 @@ export default function StakeholdersSection() {
           </p>
 
           <SweepLink
-            href="/business-and-public-sector/cities-and-public-sector"
+            href="/cities-public-sector-partnership"
             className="w-fit items-center justify-center rounded-[10px] border border-[#3A2E68] bg-[#FFFFFF] px-[24px] pt-[8.5px] pb-[9.5px] text-[15px] font-semibold leading-[24px] text-[#3A2E68]"
             fillClassName="bg-[#3A2E68]"
             hoverTextClassName="group-hover/sweep:text-[#FFFFFF]"

@@ -14,10 +14,10 @@ const columns: {
     title: "About Zoiko Mobility",
     subtitle: "Who we are and what drives us",
     links: [
-      { label: "Our story", href: "/company/our-story" },
+      { label: "Our story", href: "/our-story" },
       { label: "Our purpose", href: "/company/our-purpose" },
       { label: "Our values", href: "/company/our-values" },
-      { label: "Our leadership", href: "/company/leadership" },
+      { label: "Our leadership", href: "/leadership" },
       { label: "Our global presence", href: "/company/global-presence" },
       { label: "Why Zoiko Mobility", href: "/company/why-zoiko-mobility" },
       { label: "Fact sheet", href: "/company/fact-sheet" },
