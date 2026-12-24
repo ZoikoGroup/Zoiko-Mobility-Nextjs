@@ -11,7 +11,7 @@ const destinations = [
       "team.",
     ],
     linkLabel: "Explore partnerships",
-    href: "/business-and-public-sector/cities-and-public-sector",
+    href: "/cities-public-sector-partnership",
   },
   {
     title: "Transport providers",

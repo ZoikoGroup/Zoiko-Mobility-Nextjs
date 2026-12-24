@@ -55,8 +55,8 @@ export const primaryNav: NavGroup[] = [
     href: "/company",
     links: [
       { label: "About", href: "/about-us" },
-      { label: "Leadership", href: "/company/leadership" },
-      { label: "Our Story", href: "/company/our-story" },
+      { label: "Leadership", href: "/leadership" },
+      { label: "Our Story", href: "/our-story" },
       { label: "Zoiko Group", href: "/company/zoiko-group" },
       { label: "Contact", href: "/company/contact" },
     ],
@@ -65,11 +65,11 @@ export const primaryNav: NavGroup[] = [
     label: "Newsroom",
     href: "/newsroom",
     links: [
-      { label: "News", href: "/newsroom/news" },
-      { label: "Announcements", href: "/newsroom/announcements" },
-      { label: "Insights", href: "/newsroom/insights" },
-      { label: "Media Resources", href: "/newsroom/media-resources" },
-      { label: "FAQ", href: "/newsroom/faq" },
+      { label: "News", href: "/news" },
+      { label: "Announcements", href: "/announcements" },
+      { label: "Insights", href: "/insights" },
+      { label: "Media Resources", href: "/media-resources" },
+      { label: "FAQ", href: "/frequently-asked-questions" },
     ],
   },
 ];
@@ -111,7 +111,7 @@ export const footerColumns: NavGroup[] = [
     links: [
       { label: "Business Mobility", href: "/business-mobility" },
       { label: "Airports & Travel", href: "/business-and-public-sector/airports-and-travel" },
-      { label: "Cities & Public Sector", href: "/business-and-public-sector/cities-and-public-sector" },
+      { label: "Cities & Public Sector", href: "/cities-public-sector-partnership" },
       { label: "Register Your Interest", href: "/business-and-public-sector/register-interest" },
     ],
   },
@@ -132,7 +132,7 @@ export const footerColumns: NavGroup[] = [
       { label: "Careers", href: "/careers" },
       { label: "Life at Zoiko Mobility", href: "/careers/life-at-zoiko-mobility" },
       { label: "Help / Support", href: "/support" },
-      { label: "Accessibility Feedback", href: "/support/accessibility-feedback" },
+      { label: "Accessibility Feedback", href: "/accessibility-feedback" },
     ],
   },
   {
@@ -140,8 +140,8 @@ export const footerColumns: NavGroup[] = [
     href: "/legal",
     links: [
       { label: "Privacy", href: "/privacy" },
-      { label: "Cookies", href: "/legal/cookies" },
-      { label: "Terms of Use", href: "/legal/terms-of-use" },
+      { label: "Cookies", href: "/cookies" },
+      { label: "Terms of Use", href: "/terms-of-use" },
       { label: "Security", href: "/security" },
       { label: "Legal Notices", href: "/legal/notices" },
       { label: "Sitemap", href: "/legal/sitemap" },
