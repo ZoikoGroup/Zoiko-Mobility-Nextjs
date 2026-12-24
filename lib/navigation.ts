@@ -110,9 +110,9 @@ export const footerColumns: NavGroup[] = [
     href: "/business-and-public-sector",
     links: [
       { label: "Business Mobility", href: "/business-mobility" },
-      { label: "Airports & Travel", href: "/business-and-public-sector/airports-and-travel" },
+      { label: "Airports & Travel", href: "/airports-travel-partnerships" },
       { label: "Cities & Public Sector", href: "/cities-public-sector-partnership" },
-      { label: "Register Your Interest", href: "/business-and-public-sector/register-interest" },
+      { label: "Register Your Interest", href: "/register-your-interest" },
     ],
   },
   {
@@ -130,7 +130,7 @@ export const footerColumns: NavGroup[] = [
     href: "/careers",
     links: [
       { label: "Careers", href: "/careers" },
-      { label: "Life at Zoiko Mobility", href: "/careers/life-at-zoiko-mobility" },
+      { label: "Life at Zoiko Mobility", href: "/life-at-zoiko-mobility" },
       { label: "Help / Support", href: "/support" },
       { label: "Accessibility Feedback", href: "/accessibility-feedback" },
     ],
