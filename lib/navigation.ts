@@ -142,7 +142,7 @@ export const footerColumns: NavGroup[] = [
       { label: "Privacy", href: "/privacy" },
       { label: "Cookies", href: "/legal/cookies" },
       { label: "Terms of Use", href: "/legal/terms-of-use" },
-      { label: "Security", href: "/security" },
+      { label: "Security", href: "/legal/security" },
       { label: "Legal Notices", href: "/legal/notices" },
       { label: "Sitemap", href: "/legal/sitemap" },
     ],
