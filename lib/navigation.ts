@@ -132,7 +132,7 @@ export const footerColumns: NavGroup[] = [
       { label: "Careers", href: "/careers" },
       { label: "Life at Zoiko Mobility", href: "/careers/life-at-zoiko-mobility" },
       { label: "Help / Support", href: "/support" },
-      { label: "Accessibility Feedback", href: "/support/accessibility-feedback" },
+      { label: "Accessibility Feedback", href: "/accessibility-feedback" },
     ],
   },
   {
@@ -140,8 +140,8 @@ export const footerColumns: NavGroup[] = [
     href: "/legal",
     links: [
       { label: "Privacy", href: "/privacy" },
-      { label: "Cookies", href: "/legal/cookies" },
-      { label: "Terms of Use", href: "/legal/terms-of-use" },
+      { label: "Cookies", href: "/cookies" },
+      { label: "Terms of Use", href: "/terms-of-use" },
       { label: "Security", href: "/security" },
       { label: "Legal Notices", href: "/legal/notices" },
       { label: "Sitemap", href: "/legal/sitemap" },

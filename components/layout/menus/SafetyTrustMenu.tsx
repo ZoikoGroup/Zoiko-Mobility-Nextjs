@@ -43,7 +43,7 @@ const pillars: {
 ];
 
 const policyLinks = [
-  { label: "Privacy policy", href: "/legal/privacy" },
+  { label: "Privacy policy", href: "/privacy-notice" },
   { label: "Accessibility statement", href: "/accessibility" },
   { label: "Security contact", href: "/security" },
 ];
