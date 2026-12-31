@@ -45,9 +45,8 @@ const COMPANY_COLUMNS: CompanyColumn[] = [
       },
       {
         label: "Zoiko Group",
-        href: "/company/zoiko-group",
+        href: "/zoiko-group",
         icon: "/images/menu/company/zoiko-group.svg",
-        external: true,
       },
     ],
   },
@@ -68,7 +67,7 @@ const COMPANY_COLUMNS: CompanyColumn[] = [
       },
       {
         label: "Contact",
-        href: "/company/contact",
+        href: "/contact",
         icon: "/images/menu/company/contact.svg",
       },
     ],

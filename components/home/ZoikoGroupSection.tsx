@@ -15,7 +15,7 @@ export default function ZoikoGroupSection() {
           </p>
         </div>
 
-        <Button href="/company/zoiko-group" variant="outline-dark" className="shrink-0">
+        <Button href="/zoiko-group" variant="outline-dark" className="shrink-0">
           Discover Zoiko Group
         </Button>
       </Container>
