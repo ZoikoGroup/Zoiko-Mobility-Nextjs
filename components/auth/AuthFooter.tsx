@@ -3,9 +3,9 @@ import { Fragment } from "react";
 
 const links = [
   { label: "Privacy", href: "/privacy" },
-  { label: "Terms", href: "/terms" },
+  { label: "Terms", href: "/terms-of-use" },
   { label: "Accessibility", href: "/accessibility" },
-  { label: "Help", href: "/help" },
+  { label: "Help", href: "/support" },
 ];
 
 export default function AuthFooter() {

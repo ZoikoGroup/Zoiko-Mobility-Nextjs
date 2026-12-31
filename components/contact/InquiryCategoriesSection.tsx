@@ -39,7 +39,7 @@ const inquiryCards: InquiryCard[] = [
   {
     title: "Media inquiries",
     description: "For journalists and media researchers.",
-    links: [{ label: "Media Resources", href: "/newsroom/media-resources" }],
+    links: [{ label: "Media Resources", href: "/media-resources" }],
   },
   {
     title: "Privacy",

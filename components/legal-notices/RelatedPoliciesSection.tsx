@@ -10,12 +10,12 @@ const policies = [
   {
     title: "Cookies",
     linkLabel: "Cookies",
-    href: "/legal/cookies",
+    href: "/cookies",
   },
   {
     title: "Terms of Use",
     linkLabel: "Terms of Use",
-    href: "/legal/terms-of-use",
+    href: "/terms-of-use",
   },
   {
     title: "Security",

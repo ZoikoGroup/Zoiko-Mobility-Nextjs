@@ -119,7 +119,7 @@ const elsewhere: LinkCard[] = [
     description:
       "For media, careers or general corporate questions, use the appropriate Company or Newsroom destination when available.",
     links: [
-      { label: "Media Resources", href: "/newsroom/media-resources" },
+      { label: "Media Resources", href: "/media-resources" },
       { label: "Careers", href: "/careers" },
       { label: "Contact", href: "/company/contact" },
     ],

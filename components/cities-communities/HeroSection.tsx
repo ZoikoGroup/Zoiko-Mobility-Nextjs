@@ -49,7 +49,7 @@ export default function HeroSection() {
 
           <motion.div {...fadeUp(0.24)} className="flex flex-wrap gap-[16px] pt-[30.5px]">
             <SweepLink
-              href="/business-and-public-sector/cities-and-public-sector"
+              href="/cities-public-sector-partnership"
               className="h-[52px] items-center justify-center rounded-[10px] border border-transparent bg-[#E8720C] px-[28px] pt-[11.21px] pb-[12.79px] text-[16px] font-semibold leading-[25.6px] text-[#FFFFFF] hover:border-[#E8720C]"
               fillClassName="bg-[#FFFFFF]"
               hoverTextClassName="group-hover/sweep:text-[#E8720C]"

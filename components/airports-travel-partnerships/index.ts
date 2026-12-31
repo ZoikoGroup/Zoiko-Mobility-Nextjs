@@ -1,0 +1,9 @@
+export { default as HeroSection } from "./HeroSection";
+export { default as ApproachSection } from "./ApproachSection";
+export { default as CoordinationNeedsSection } from "./CoordinationNeedsSection";
+export { default as PrepareSection } from "./PrepareSection";
+export { default as EvaluationSection } from "./EvaluationSection";
+export { default as GovernanceSection } from "./GovernanceSection";
+export { default as DestinationsSection } from "./DestinationsSection";
+export { default as FinalCtaSection } from "./FinalCtaSection";
+export { default as FaqSection } from "./FaqSection";

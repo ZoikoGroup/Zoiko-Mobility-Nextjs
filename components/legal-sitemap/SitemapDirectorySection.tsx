@@ -66,27 +66,27 @@ const categories: SitemapCategory[] = [
     title: "Business & Public Sector",
     items: [
       { label: "Business Partnerships", note: "(commercial)", href: "/business-mobility" },
-      { label: "Airports & Travel", href: "/business-and-public-sector/airports-and-travel" },
-      { label: "Cities & Public Sector", href: "/business-and-public-sector/cities-and-public-sector" },
+      { label: "Airports & Travel", href: "/airports-travel-partnerships" },
+      { label: "Cities & Public Sector", href: "/cities-public-sector-partnership" },
     ],
   },
   {
     title: "Company",
     items: [
       { label: "About", href: "/about-us" },
-      { label: "Leadership", href: "/company/leadership" },
-      { label: "Our Story", href: "/company/our-story" },
+      { label: "Leadership", href: "/leadership" },
+      { label: "Our Story", href: "/our-story" },
       { label: "Contact", href: "/contact" },
     ],
   },
   {
     title: "Newsroom & Resources",
     items: [
-      { label: "News", href: "/newsroom/news" },
-      { label: "Announcements", href: "/newsroom/announcements" },
-      { label: "Insights", href: "/newsroom/insights" },
-      { label: "Media Resources", href: "/newsroom/media-resources" },
-      { label: "FAQ", href: "/newsroom/faq" },
+      { label: "News", href: "/news" },
+      { label: "Announcements", href: "/announcements" },
+      { label: "Insights", href: "/insights" },
+      { label: "Media Resources", href: "/media-resources" },
+      { label: "FAQ", href: "/frequently-asked-questions" },
     ],
   },
   {
@@ -94,15 +94,15 @@ const categories: SitemapCategory[] = [
     items: [
       { label: "Careers", href: "/careers" },
       { label: "Help / Support", href: "/support" },
-      { label: "Accessibility Feedback", href: "/support/accessibility-feedback" },
+      { label: "Accessibility Feedback", href: "/accessibility-feedback" },
     ],
   },
   {
     title: "Legal & Governance",
     items: [
       { label: "Privacy Notice", href: "/privacy" },
-      { label: "Cookies", href: "/legal/cookies" },
-      { label: "Terms of Use", href: "/legal/terms-of-use" },
+      { label: "Cookies", href: "/cookies" },
+      { label: "Terms of Use", href: "/terms-of-use" },
       { label: "Security", href: "/legal/security" },
       { label: "Legal Notices", href: "/legal/notices" },
       { label: "Sitemap (current page)", isCurrent: true },

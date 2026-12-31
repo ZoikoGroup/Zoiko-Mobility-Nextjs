@@ -12,7 +12,7 @@ const cards = [
     title: "Our Story",
     description: "Corporate story information for Zoiko Mobility Inc.",
     linkLabel: "Our Story",
-    href: "/company/our-story",
+    href: "/our-story",
   },
   {
     title: "Our Brands",
